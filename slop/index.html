@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Slop</title>
-<meta name="claude:search" content="A satirical product launch site for literal slop. Scroll to direct a real-time 3D viscous fluid that floats, splats, pours over a plinth, spins, comes apart, becomes a cube and finally answers you. Stir it with a cursor or finger, smother whatever is bothering you, choose a size and reserve a ladle. Deadpan tech-launch parody with WebGL liquid physics and big parallax lettering.">
+<meta name="claude:search" content="A satirical product launch site for AI slop, made physical. Scroll to direct a real-time 3D liquid that floats, splats, pours over a plinth, comes apart, answers any prompt by smothering it, and finally says yes. Stir it, set its temperature, choose a model, collect a receipt. Deadpan tech-launch parody of generative AI with WebGL liquid physics and parallax lettering.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Everyone else is generating it. We have a vat.">
+<meta name="description" content="AI slop, now available as a liquid.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -81,7 +81,7 @@ figcaption{margin-top:14px}
 #fix div{display:flex;gap:10px}
 #woe{flex:1;font:500 17px "Instrument Sans",sans-serif;color:var(--ink);background:transparent;border:2px solid var(--ink);border-radius:99px;padding:0 22px;height:56px}
 #woe::placeholder{color:inherit;opacity:.8}#cover{flex:none}
-#feel{font:750 min(17vw,34vh)/1 var(--display);letter-spacing:-.045em;margin:0;max-width:none}
+#feel{font:750 min(15vw,34vh)/1 var(--display);letter-spacing:-.045em;margin:0;max-width:none}
 #warm .pin{justify-content:flex-start;padding-top:19vh}
 #want .pin{justify-content:flex-end}
 #want .btn{margin-top:26px}
@@ -105,7 +105,7 @@ footer p{margin:0 0 16px}
  body{font-size:17px}
  nav a:not(.btn){display:none}
  nav button{padding:0 9px}
- #parts li{padding-left:22px;font-size:15px}#parts b{font-size:17px}
+ #parts li{padding-left:14px;font-size:14px}#parts b{font-size:17px}
  .pin{justify-content:flex-end}.pin>h2{max-width:none}.right>*{width:100%}
  p{margin-top:16px}
  .herobar{flex-direction:column;align-items:flex-start;gap:18px}
@@ -129,7 +129,7 @@ footer p{margin:0 0 16px}
 <header>
   <div><a class="brand" href="#top">Slop</a><div id="meter">Resistance <b>100%</b></div></div>
   <nav aria-label="Main">
-    <a href="#sizes">Sizes</a><a href="#spec">Specification</a>
+    <a href="#sizes">Models</a><a href="#spec">Compare</a>
     <button id="sound" aria-pressed="false">Sound</button><button id="settle" aria-pressed="false">Pause</button>
     <a class="btn" href="#want">Get slop</a>
   </nav>
@@ -138,54 +138,54 @@ footer p{margin:0 0 16px}
 <main>
   <section id="top" data-scene="hero" data-word="Sl<i>o</i>p" style="--h:170vh"><div class="pin end">
     <h1 class="sr">Slop</h1>
-    <div class="herobar"><p class="lede">Everyone else is generating it.<br>We have a vat.</p>
+    <div class="herobar"><p class="lede">AI slop.<br>Now available as a liquid.</p>
     <p>Stir it. Hold to summon it.</p></div>
   </div></section>
 
-  <section data-scene="splat" data-word="Splat"><div class="pin">
-    <h2>Slop used to be something that happened on a screen.</h2>
-    <p class="lede">Today, for the first time, it can happen on your floor.</p>
+  <section data-scene="splat" data-word="Full"><div class="pin">
+    <h2>The internet is full.</h2>
+    <p class="lede">Every article nobody wrote. Every comment nobody meant. It had to go somewhere, and we found your floor.</p>
   </div></section>
 
-  <section data-scene="pour" data-word="Slowly"><div class="pin right">
-    <h2>It arrives when it arrives.</h2>
-    <p class="lede">Water rushes. Honey performs. Slop proceeds, at a speed our engineers have recorded as “still going”.</p>
-    <div class="dial"><label for="mu">Reluctance</label><input id="mu" type="range" min="0" max="100" value="55"><output for="mu" id="mus"></output></div>
+  <section data-scene="pour" data-word="More"><div class="pin right">
+    <h2>Generated fresh, all day, for no one.</h2>
+    <p class="lede">Our model has read everything humanity ever wrote, and this is what it took from it.</p>
+    <div class="dial"><label for="mu">Temperature</label><input id="mu" type="range" min="0" max="100" value="55"><output for="mu" id="mus"></output></div>
   </div></section>
 
-  <section data-scene="spin" data-word="Nothing"><div class="pin">
-    <h2>We removed every feature.</h2>
-    <p class="lede">Then we removed the button. Then the edges. What remained could not be simplified, folded or picked up.</p>
+  <section data-scene="spin" data-word="Nobody"><div class="pin">
+    <h2>No human was involved.</h2>
+    <p class="lede">Not in the making. Not in the checking. We asked who had approved it, and everyone turned to look at the slop.</p>
   </div></section>
 
-  <section data-scene="parts" data-word="Inside"><div class="pin">
-    <h2>We opened it up.</h2>
-    <p class="lede">A complete technical account of what’s in there.</p>
-    <ul id="parts"><li><b>Upper slop</b>Takes the credit.</li><li><b>Core slop</b>Load-bearing.</li><li><b>Lower slop</b>Knows what it did.</li></ul>
+  <section data-scene="parts" data-word="Hello?"><div class="pin">
+    <h2>We looked inside for a point.</h2>
+    <p class="lede">The search has been called off.</p>
+    <ul id="parts"><li><b>Opening slop</b>“In today’s fast-paced world…”</li><li><b>Main slop</b>“It’s not just slop. It’s a movement.”</li><li><b>Closing slop</b>“In conclusion, slop.”</li></ul>
   </div></section>
 
   <section id="apply" data-scene="apply" style="--h:230vh"><div class="pin">
-    <h2>Put it on anything.</h2>
-    <form id="fix"><p id="done" aria-live="polite">Slop resolves most things by being on top of them.</p>
-      <div><label class="sr" for="woe">Something that is bothering you</label><input id="woe" maxlength="70" autocomplete="off" placeholder="Or type what’s bothering you"><button class="btn" id="cover">Apply slop</button></div></form>
+    <h2>Ask it anything.</h2>
+    <form id="fix"><p id="done" aria-live="polite">Every prompt gets the same answer. It’s very consistent.</p>
+      <div><label class="sr" for="woe">Your prompt</label><input id="woe" maxlength="70" autocomplete="off" placeholder="Or type your own prompt"><button class="btn" id="cover">Generate</button></div></form>
   </div></section>
 
   <section id="sizes" data-scene="size" data-word="Some"><div class="pin right">
-    <h2>There’s a slop for you.</h2>
-    <div class="sizes" role="group" aria-label="Choose a slop"></div>
+    <h2>Choose your model.</h2>
+    <div class="sizes" role="group" aria-label="Choose a model"></div>
     <div aria-live="polite"><p class="lede" id="blurb"></p><p id="price"></p></div>
   </div></section>
 
   <section id="spec" data-scene="spec"><div class="in">
-    <h2>How it compares with artificial intelligence.</h2>
-    <table><thead><tr><th scope="col"><span class="sr">Measure</span></th><th scope="col">AI</th><th scope="col">Slop</th></tr></thead><tbody>
-    <tr><th scope="row">Parameters</th><td>Trillions</td><td>Wet</td></tr>
-    <tr><th scope="row">Training</th><td>The entire internet</td><td>Did not respond to the whistle</td></tr>
-    <tr><th scope="row">Hands</th><td>Six fingers, sometimes seven</td><td>None, rendered perfectly</td></tr>
-    <tr><th scope="row">Hallucinations</th><td>Occasional</td><td>Only if left in the sun</td></tr>
-    <tr><th scope="row">Context window</th><td>Very large</td><td>Please keep it open</td></tr>
-    <tr><th scope="row">Alignment</th><td>Unsolved</td><td>Finds the lowest point in the room</td></tr>
-    <tr><th scope="row">Your job</th><td>Interested</td><td>Has not applied</td></tr>
+    <h2>How it compares with human work.</h2>
+    <table><thead><tr><th scope="col"><span class="sr">Measure</span></th><th scope="col">Human</th><th scope="col">Slop</th></tr></thead><tbody>
+    <tr><th scope="row">Time taken</th><td>Eleven years</td><td>Already happened</td></tr>
+    <tr><th scope="row">Hands</th><td>Five fingers each</td><td>Yes</td></tr>
+    <tr><th scope="row">Sources</th><td>Cited</td><td>Felt right</td></tr>
+    <tr><th scope="row">Length</th><td>As long as it needs</td><td>As much as you can carry</td></tr>
+    <tr><th scope="row">Em dashes</th><td>Occasional</td><td>Structural</td></tr>
+    <tr><th scope="row">Proofread</th><td>Twice</td><td>By more slop</td></tr>
+    <tr><th scope="row">Feelings</th><td>Too many</td><td>“Great question!”</td></tr>
     </tbody></table>
   </div></section>
 
@@ -195,16 +195,16 @@ footer p{margin:0 0 16px}
   </div></section>
 
   <section id="reviews" data-scene="reviews"><div class="in">
-    <h2>People are calling it “that”.</h2>
-    <figure><blockquote>I put it down. It stayed down. I can’t say that about my phone.</blockquote><figcaption>Denise, sitting nearby</figcaption></figure>
-    <figure><blockquote>The dog looked at it, then at me, and made her decision.</blockquote><figcaption>Martin, former dog owner</figcaption></figure>
-    <figure><blockquote>We asked for a strategy. This was better than the strategy.</blockquote><figcaption>A board of directors, unanimously</figcaption></figure>
-    <figure><blockquote>I was here for the bin.</blockquote><figcaption>Raccoon, verified purchase</figcaption></figure>
+    <h2>Engagement is up.</h2>
+    <figure><blockquote>As a busy professional, I love slop. As a busy professional, I love slop.</blockquote><figcaption>Verified human</figcaption></figure>
+    <figure><blockquote>I was going to write something myself. Then I remembered I didn’t have to.</blockquote><figcaption>Martin, author of 900 books this week</figcaption></figure>
+    <figure><blockquote>It said nothing, at length, with total confidence. We’ve made it our strategy.</blockquote><figcaption>A board of directors, unanimously</figcaption></figure>
+    <figure><blockquote>So beautiful!! Is this real? Did you make this?</blockquote><figcaption>Somebody’s aunt</figcaption></figure>
   </div></section>
 
   <section id="warm" data-scene="tide"><div class="pin mid">
-    <h2 class="sr">Warm. Heavy. Quiet. Yours.</h2>
-    <div id="feel" aria-hidden="true">Warm.</div>
+    <h2 class="sr">Smooth. Endless. Effortless. Yours.</h2>
+    <div id="feel" aria-hidden="true">Smooth.</div>
   </div></section>
 
   <section id="want" data-scene="want" data-word="" style="--h:200vh"><div class="pin mid">
@@ -218,11 +218,11 @@ footer p{margin:0 0 16px}
 <dialog id="slip" aria-labelledby="sliph"><h2 id="sliph">Slop</h2><p>Proof of wanting</p><dl></dl><p id="fine">Keep this. We won’t.</p><button class="btn" id="copy">Copy receipt</button><button id="shut">Close</button></dialog>
 
 <footer>
-  <h2>Slop. It was always going to be slop.</h2>
+  <h2>You were going to look at something.</h2>
   <div>
-    <p>Slop is not a food, a floor coating or a strategy. No slop will be shipped. We’re as disappointed as you are.</p>
-    <p>This page was made by an AI, which makes it the other kind of slop.</p>
-    <p><a href="#top" style="color:inherit">Return to the vat</a></p>
+    <p>Slop is a fictional product. Nothing will be charged or shipped. The other kind of slop is real and has already been delivered.</p>
+    <p>This page was written by an AI. You read all of it.</p>
+    <p><a href="#top" style="color:inherit">Return to the slop</a></p>
   </div>
 </footer>
 
@@ -450,10 +450,10 @@ const scenes={
   want:{bg:'#ff9d97',shape:'heart',spring:.07,damp:.16,sway:.4,h:44,w:27,y:.42,m:{y:.42}}
 };
 const sizes=[
-  ['Slop','The original. A quantity of slop, in the shape it was in when we found it.','$4',{pull:.13,wobble:.03}],
-  ['Slop Pro','The same slop, with corners. For professionals, who have corners.','$1,299',{shape:'cube',spring:.045,damp:.16,turn:.012,pitch:.38,yaw:.5}],
-  ['Slop Air','Slop with less slop in it. The hole is the premium part.','$1,899',{shape:'ring',spring:.045,damp:.16,turn:.02,h:34}],
-  ['Slop Max','All of it, at once, on the ground. Please clear a room.','Bring a tarp',{g:.17,pull:.03,flat:0,mu:.7,grip:.95,look:9,pitch:.45,shade:.7}]];
+  ['Slop','The free tier. You’ve already had some today.','$0',{pull:.13,wobble:.03}],
+  ['Slop Pro','The same slop, but it thinks for longer first. It came back a cube.','$200 a month',{shape:'cube',spring:.045,damp:.16,turn:.012,pitch:.38,yaw:.5}],
+  ['Slop Air','A lighter model. The hole is where the facts were.','$20 a month',{shape:'ring',spring:.045,damp:.16,turn:.02,h:34}],
+  ['Slop Max','Everything it has, all at once. You’d asked a yes or no question.','$2,000 a month',{g:.17,pull:.03,flat:0,mu:.7,grip:.95,look:9,pitch:.45,shade:.7}]];
 let pick=1,smother=false,ladles=0,now='hero';
 $('.sizes').innerHTML=sizes.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
 function choose(i){pick=i;$('#blurb').textContent=sizes[i][1];$('#price').textContent=sizes[i][2];document.querySelectorAll('.sizes button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
@@ -461,31 +461,31 @@ choose(1);$('.sizes').onclick=e=>{const b=e.target.closest('button');if(b)choose
 function current(){let s={...base,...scenes[now]};let key=now;
   if(now==='size'){Object.assign(s,sizes[pick][3]);key+=pick}
   if(now==='want'&&ladles){Object.assign(s,{shape:'yes',sway:.12,w:62,h:56,y:.47,spring:.06});key='yes'+ladles}
-  if(now==='pour'){const v=$('#mu').value/100;s.mu=.04+v*1.15;s.g=.17-v*.06}
+  if(now==='pour'){const v=$('#mu').value/100;s.mu=1.19-v*1.15;s.g=.11+v*.06}
   if(small()&&scenes[now].m)Object.assign(s,scenes[now].m);if(now==='want'&&ladles&&small())s.w=60;
   if(now==='apply'&&smother){Object.assign(s,{shape:'slab',cy:22,spring:.06,damp:.16,pull:0});key='smother'}
   if(now==='want'&&innerHeight<520&&!(innerWidth<600))Object.assign(s,{x:-.5,y:-.05},ladles?{w:120}:{h:34});
   s.key=key;return s}
-const moods=['Basically soup. We don’t talk about soup.','Willing.','Factory setting. There is no factory.','Considering it.','Has stopped to think about what you said.'];
+const moods=['Frozen. Gives the same slop every time.','Sensible. Has started using bullet points.','Balanced. Wrong about half of it.','Creative. Has cited a book that doesn’t exist.','Scalding. Believes it is the Pope.'];
 const mood=()=>$('#mus').textContent=moods[Math.min(4,$('#mu').value/20|0)];$('#mu').oninput=mood;mood();
-/* Problems, and what to put on them. */
-const woes=['Quick sync, Friday, 4:45pm','Your password must contain a hieroglyph','Just circling back on this!','We value your privacy (and our 1,204 partners)','This meeting is being summarised by four robots'];
-const verdicts=['Handled.','Resolved. Do not lift it to check.','That’s slop’s problem now.','Gone. We don’t know where.','Slop has replied on your behalf.'];
+/* Prompts, and what they get. */
+const woes=['Write my wedding vows','Reply to Mum, make it sound like me','Summarise this book so I can say I’ve read it','Apologise to all 400 of them, but warmly','Make the logo more like a logo'];
+const verdicts=['Great question! Here you go.','You’re absolutely right. Here’s slop.','I’ve made it more engaging.','Done. I’ve also replaced the original.','Would you like that as a bulleted slop?'];
 let woe=0,hush=0;const woeEl=$('#problem p');
 function pose(t){$('#problem').classList.remove('gone');woeEl.textContent=t;let z=Math.min(76,innerWidth*.13);do woeEl.style.fontSize=z+'px';while((z-=2)>20&&(woeEl.offsetHeight>innerHeight*12.5/Math.max(46,42*innerHeight/innerWidth)||woeEl.scrollWidth>woeEl.clientWidth))}
 pose(woes[0]);document.fonts?.ready.then(()=>pose(woeEl.textContent));addEventListener('resize',()=>pose(woeEl.textContent));
 $('#woe').oninput=e=>{if(!smother)pose(e.target.value.trim()||woes[woe])};
 $('#fix').onsubmit=e=>{e.preventDefault();clearTimeout(hush);
-  if(smother){smother=false;woe=(woe+1)%woes.length;$('#woe').value='';pose(woes[woe]);$('#cover').textContent='Apply slop';$('#done').textContent='Here’s another one.'}
-  else{smother=true;$('#cover').textContent='Next problem';if(loud)blop(.6,.5);hush=setTimeout(()=>{$('#problem').classList.add('gone');$('#done').textContent=verdicts[woe]},2600)}};
-const replies=['One ladle, reserved in your name. We don’t know your name. It’s a good system.','Two ladles. You’re what we call a customer.','Three ladles. Do you own a bowl?','That’s four. The vat has asked about you.','We’ve stopped counting. It felt judgemental.'];
+  if(smother){smother=false;woe=(woe+1)%woes.length;$('#woe').value='';pose(woes[woe]);$('#cover').textContent='Generate';$('#done').textContent='It’s listening. It’s always listening.'}
+  else{smother=true;$('#cover').textContent='New prompt';if(loud)blop(.6,.5);hush=setTimeout(()=>{$('#problem').classList.add('gone');$('#done').textContent=verdicts[woe]},2600)}};
+const replies=['One serving generated. It only took a small lake.','Two. Nobody has checked the first one.','Three. Legally, you’re now a content agency.','Four. This is how it happened to everyone else.','We’ve stopped counting. The slop is counting.'];
 $('#get').onclick=e=>{ladles++;$('#reply').textContent=replies[Math.min(ladles,5)-1];e.target.textContent='Get more slop';$('#proof').hidden=false;kick=.5;if(loud)[1,1.35,1.8].forEach((f,i)=>blop(f,.45,i*.13))};
 
 /* Lettering that lives behind the slop and scrolls at its own pace. */
 const secs=[...document.querySelectorAll('section')],words=secs.map(s=>{if(!s.dataset.word)return null;const e=document.createElement('span');e.innerHTML=s.dataset.word.replace(/<i>o<\/i>|\w/g,m=>m[0]==='<'?m:`<b>${m}</b>`);$('#words').append(e);e.bits=[...e.querySelectorAll('b')].map(n=>({n,y:0,v:0}));return e});
 const hole=$('#words i');
 let kick=0,vel=0,last=scrollY,paused=false,energy=0,seen=0,stirred=0,appetite=0;
-const feels=['Warm.','Heavy.','Quiet.','Yours.'];
+const feels=['Smooth.','Endless.','Effortless.','Yours.'];
 function setText(e,t){if(e.textContent!==t)e.textContent=t}
 function scrollWork(){
   const H=innerHeight;let i=0;
@@ -504,15 +504,15 @@ const u=(n,w)=>n+' '+w+(n===1?'':'s'),stirs=()=>Math.floor(stirred/1400);
 setInterval(()=>{if(document.hidden)return;seen++;if(now!=='stare'&&now!=='spec')return;
   const m=Math.floor(seen/60),s=seen%60,t=stirs();
   setText($('#time'),m?u(m,'minute')+(s?' and '+u(s,'second'):''):u(s,'second'));
-  setText($('#stirs'),t<1?'You haven’t stirred it once. Nobody is that strong. It’s right there.':t<3?`You’ve stirred it ${t<2?'once':'twice'}. Nobody asked you to.`:`You’ve stirred it ${t} times. Nobody asked you to.`)},1000);
+  setText($('#stirs'),'You do this every day. It doesn’t usually shimmer. '+(t<1?'You haven’t stirred it once. That’s more restraint than you showed the feed.':t<3?`You’ve stirred it ${t<2?'once':'twice'}. Nobody asked you to.`:`You’ve stirred it ${t} times. Nobody asked you to.`))},1000);
 $('#settle').onclick=e=>{paused=!paused;e.target.textContent=paused?'Resume':'Pause';e.target.setAttribute('aria-pressed',paused)};
 
 /* Receipt */
 const slip=$('#slip');let lines=[];
-$('#proof').onclick=()=>{lines=[['Slop, by the ladle',ladles],['Time spent looking',Math.floor(seen/60)+'m '+seen%60+'s'],['Times stirred',stirs()],['Reluctance',$('#mu').value+' of 100'],['Resistance left','None'],['Total','$0.00']];
+$('#proof').onclick=()=>{lines=[['Slop, servings',ladles],['Time spent looking',Math.floor(seen/60)+'m '+seen%60+'s'],['Times stirred',stirs()],['Temperature',($('#mu').value/100).toFixed(2)],['Humans involved','You'],['Resistance left','None'],['Total','$0.00']];
   $('#slip dl').innerHTML=lines.map(l=>`<div><dt>${l[0]}</dt><dd>${l[1]}</dd></div>`).join('');$('#copy').textContent='Copy receipt';slip.showModal()};
 $('#shut').onclick=()=>slip.close();slip.onclick=e=>{if(e.target===slip)slip.close()};
-$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('SLOP. Proof of wanting.\n'+lines.map(l=>l.join(': ')).join('\n')+'\nNobody made me do this.');e.target.textContent='Copied'}catch{e.target.textContent='Couldn’t copy. Select the text instead'}};
+$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('SLOP. Proof of wanting.\n'+lines.map(l=>l.join(': ')).join('\n')+'\nWritten by a human, allegedly.');e.target.textContent='Copied'}catch{e.target.textContent='Couldn’t copy. Select the text instead'}};
 
 /* Sound: a wet murmur and individual bubbles, both driven by how fast the slop is really moving. */
 let ac=null,bed,band,out,loud=false,next=0;
